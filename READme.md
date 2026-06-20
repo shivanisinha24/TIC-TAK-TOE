@@ -20,7 +20,7 @@ Deployment → Hosted on GitHub Pages for easy access
 
  Deployment
 The project is deployed using GitHub Pages.
-live demo:
+live demo:https://shivanisinha24.github.io/TIC-TAK-TOE/
 
 github local link:
-
+https://github.com/shivanisinha24/TIC-TAK-TOE.git
